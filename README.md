@@ -12,7 +12,8 @@ Please take a look at my repositories and if you see something you like, feel fr
 
 ## Profile Stats 📈
 ![profile view count](https://komarev.com/ghpvc/?username=KumarUniverse&color=brightgreen)  
-[![Akash's GitHub stats](https://github-readme-stats.vercel.app/api?username=KumarUniverse)](https://github.com/KumarUniverse/github-readme-stats)
+[![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=KumarUniverse&theme_light=light_github&theme_dark=dark_github)](https://github.com/stats-organization/github-stats-extended)
+[![Akash's GitHub stats](https://github-stats-extended.vercel.app/api?username=KumarUniverse&theme_light=light_github&theme_dark=dark_github&show_icons=true&include_all_commits=true)](https://github.com/stats-organization/github-stats-extended)
 
 ## Contact Me 📫
 [![Github](https://img.shields.io/badge/GitHub-181717.svg?style=for-the-badge&logo=GitHub&logoColor=white)](https://github.com/KumarUniverse)
